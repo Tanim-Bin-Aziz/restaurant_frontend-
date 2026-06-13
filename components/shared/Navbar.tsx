@@ -121,19 +121,34 @@ function NavbarComponent() {
         </ul>
 
         {/* CTA */}
-        <a
-          href="#reservation"
-          className="hidden lg:inline-flex items-center gap-2 border border-[#c9973a] px-6 py-2.5 text-[#c9973a] transition-all duration-300 hover:bg-[#c9973a] hover:text-[#0a0805]"
-          style={{
-            fontFamily: "'Raleway', sans-serif",
-            fontSize: "11px",
-            fontWeight: 700,
-            letterSpacing: "0.15em",
-          }}
-        >
-          RESERVE TABLE
-        </a>
+        {/* CTA */}
+        <div className="hidden lg:flex items-center gap-3">
+          <a
+            href="/admin"
+            className="inline-flex items-center border border-[#c9973a]/40 px-5 py-2.5 text-[#c9973a] transition-all duration-300 hover:bg-[#c9973a] hover:text-[#0a0805]"
+            style={{
+              fontFamily: "'Raleway', sans-serif",
+              fontSize: "11px",
+              fontWeight: 700,
+              letterSpacing: "0.15em",
+            }}
+          >
+            ADMIN
+          </a>
 
+          <a
+            href="#reservation"
+            className="inline-flex items-center border border-[#c9973a] px-6 py-2.5 text-[#c9973a] transition-all duration-300 hover:bg-[#c9973a] hover:text-[#0a0805]"
+            style={{
+              fontFamily: "'Raleway', sans-serif",
+              fontSize: "11px",
+              fontWeight: 700,
+              letterSpacing: "0.15em",
+            }}
+          >
+            RESERVE TABLE
+          </a>
+        </div>
         {/* Mobile Button */}
         <button
           type="button"
@@ -186,7 +201,21 @@ function NavbarComponent() {
                   </a>
                 </li>
               ))}
-
+              <li>
+                <a
+                  href="/admin"
+                  onClick={closeMenu}
+                  className="block text-[#c9b08a] transition-colors hover:text-[#c9973a]"
+                  style={{
+                    fontFamily: "'Raleway', sans-serif",
+                    fontSize: "12px",
+                    fontWeight: 600,
+                    letterSpacing: "0.12em",
+                  }}
+                >
+                  ADMIN
+                </a>
+              </li>
               <li>
                 <a
                   href="#reservation"
