@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback, memo } from "react";
-import { Menu, X, ChefHat } from "lucide-react";
+import { Beef, Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 interface NavLink {
@@ -67,10 +67,10 @@ function NavbarComponent() {
         <a
           href="#"
           className="flex items-center gap-3 shrink-0"
-          aria-label="Prime Steak House"
+          aria-label="Steak Junction"
         >
           <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#c9973a]/30 bg-[#111]">
-            <ChefHat size={22} className="text-[#c9973a]" strokeWidth={1.75} />
+            <Beef size={22} className="text-[#c9973a]" strokeWidth={1.75} />
           </div>
 
           <div>
@@ -82,18 +82,7 @@ function NavbarComponent() {
                 fontWeight: 700,
               }}
             >
-              Prime
-            </span>
-
-            <span
-              className="block leading-none tracking-[0.25em] text-[#c9973a]"
-              style={{
-                fontFamily: "'Raleway', sans-serif",
-                fontSize: "9px",
-                fontWeight: 600,
-              }}
-            >
-              STEAK HOUSE
+              Steak Junction
             </span>
           </div>
         </a>
