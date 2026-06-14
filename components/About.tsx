@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { Award } from "lucide-react";
+import Image from "next/image";
 import { JSX } from "react/jsx-runtime";
 
 type Stat = {
@@ -53,8 +54,10 @@ function GalleryImage({
   className?: string;
 }) {
   return (
-    <img
+    <Image
       src={src}
+      width={800}
+      height={600}
       alt={alt}
       loading="lazy"
       decoding="async"
@@ -101,7 +104,7 @@ export function About(): JSX.Element {
                 <GalleryImage
                   src="https://images.unsplash.com/photo-1744776411221-702f2848b0b2?w=800"
                   alt="Restaurant Interior"
-                  className="h-[175px] sm:h-[240px]"
+                  className="h-43.75 sm:h-60"
                 />
               </div>
             </div>
@@ -177,7 +180,7 @@ export function About(): JSX.Element {
               href="#reservation"
               className="
                 inline-flex
-                min-h-[52px]
+                min-h-13
                 items-center
                 justify-center
                 border
