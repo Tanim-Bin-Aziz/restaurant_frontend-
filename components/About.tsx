@@ -37,9 +37,7 @@ function StatCard({ value, label }: Stat) {
         {value}
       </h3>
 
-      <p className="mt-1 text-[11px] tracking-[0.05em] text-[#9a836a]">
-        {label}
-      </p>
+      <p className="mt-1 text-[11px] tracking-wider text-[#9a836a]">{label}</p>
     </div>
   );
 }
@@ -86,17 +84,17 @@ export function About(): JSX.Element {
                 <GalleryImage
                   src="https://images.unsplash.com/photo-1574966740637-12c84035a4f2?w=800"
                   alt="Executive Chef"
-                  className="h-[360px] sm:h-[500px]"
+                  className="h-90 sm:h-125"
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent" />
               </div>
 
               <div className="overflow-hidden">
                 <GalleryImage
                   src="https://images.unsplash.com/photo-1714692571386-0f26dec1bab5?w=800"
                   alt="Fine Dining"
-                  className="h-[175px] sm:h-[240px]"
+                  className="h-43.75 sm:h-60"
                 />
               </div>
 
@@ -147,8 +145,7 @@ export function About(): JSX.Element {
             <h2 className="mb-6 font-serif text-[2.1rem] leading-[1.15] text-[#f5ede0] sm:text-[2.7rem] lg:text-[4rem]">
               Crafting Memories,
               <br />
-              <em className="text-[#c9973a] not-italic italic">One Cut</em> at a
-              Time
+              <em className="text-[#c9973a] not-italic">One Cut</em> at a Time
             </h2>
 
             <p className="mb-5 text-[15px] leading-[1.95] text-[#9a836a]">
